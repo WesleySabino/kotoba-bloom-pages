@@ -1,6 +1,6 @@
 # Kotoba Bloom on GitHub Pages
 
-[Play Kotoba Bloom](https://kotoba-bloom.nihongogrove.top/) · [Game source and controls](https://github.com/WesleySabino/japanese-games/tree/main/02-kotoba-bloom) · [Asset credits](https://github.com/WesleySabino/japanese-games/blob/main/THIRD_PARTY_NOTICES.md)
+[Play Kotoba Bloom](https://kotoba-bloom.nihongogrove.top/) · [How to play](https://kotoba-bloom.nihongogrove.top/about.html) · [Game source and controls](https://github.com/WesleySabino/japanese-games/tree/main/02-kotoba-bloom) · [Asset credits](https://github.com/WesleySabino/japanese-games/blob/main/THIRD_PARTY_NOTICES.md)
 
 This repository hosts the deployment workflow for Kotoba Bloom. The game and all contributions live in [Japanese Games](https://github.com/WesleySabino/japanese-games). Keeping the two Pages sites separate lets Kana Rain keep its own address and release schedule.
 
